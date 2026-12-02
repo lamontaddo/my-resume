@@ -37,11 +37,11 @@ const worlds = [
     video: "/jister.MP4",
     href: "https://jister.me",
   },
-  {
-    title: "HOEFAX",
-    video: "/hoefax.MP4",
-    href: "https://hoefax.link",
-  },
+  // {
+  //   title: "HOEFAX",
+  //   video: "/hoefax.MP4",
+  //   href: "https://hoefax.link",
+  // },
   {
     title: "Lamont",
     video: "/lamont.MP4",
