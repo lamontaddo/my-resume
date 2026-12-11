@@ -52,6 +52,16 @@ const worlds = [
     video: "/lamont.MP4",
     href: "https://app.indiverse.me/world/lamont",
   },
+  {
+    title: "meProgram",
+    video: "/meProgram.MP4",
+    href: "https://www.me-program.com/",
+  },
+  {
+    title: "Lamont",
+    video: "/lamont.MP4",
+    href: "https://app.indiverse.me/world/lamont",
+  },
 
 ];
 
